@@ -1,6 +1,18 @@
 .header {
-  background-color: #f1f9fa;
+  background-color: #000000;
+  color:white;
   padding: 20px;
   text-align: center;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
 }
+
+.title{
+  margin: 0;
+  font-size: 32px;
+  color:red
+}
+
